@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Chavos MS | Restaurante de Comida Mexicana Temático</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">Los Chavos <span>MS</span></a>
+            
+            <nav class="nav-menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#experiencias">La Vecindad</a>
+                <a href="#menu">Nuestro Menú</a>
+                <a href="#opiniones">Opiniones</a>
+                <a href="#contacto" class="btn-nav">Reservar / Pedir</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-overlay"></div> 
+            <div class="hero-content">
+                <p class="hero-subtitle">Restaurante Mexicano Temático en Bogotá</p>
+                <h1>El auténtico sabor mexicano con la mejor vibra de la vecindad</h1>
+                <p class="hero-description">Disfruta de platillos legendarios, tacos de verdad y costillitas brutales al sur de Bogotá. Un ambiente único inigualable a precios al alcance de todos.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">🔥 Ver el Menú</a>
+                    <a href="#contacto" class="btn btn-secondary">📍 Ubicación</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencias" class="features-section-premium">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Mucho más que un Restaurante Mexicano</h2>
+                    <div class="title-line"></div>
+                    <p>El rincón temático perfecto en el sur de la ciudad para compartir tus mejores momentos</p>
+                </div>
+
+                <div class="bento-grid">
+                    
+                    <div class="bento-card card-large">
+                        <div class="bento-card-bg" style="background-image: linear-gradient(to top, rgba(17,17,21,0.95), rgba(17,17,21,0.4)), url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1000&q=80');"></div>
+                        <div class="bento-card-content">
+                            <span class="bento-tag">🎵 Ambiente Imperdible</span>
+                            <h3>Un Rincón de la Vecindad en Bogotá</h3>
+                            <p>No es solo comer, es revivir momentos inolvidables. Disfruta de un espacio totalmente hermoso e inigualable diseñado para capturar la esencia de la cultura de la vecindad con luces y música perfectas para charlar y festejar.</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card card-medium">
+                        <div class="bento-card-bg" style="background-image: linear-gradient(to top, rgba(17,17,21,0.95), rgba(17,17,21,0.3)), url('https://images.unsplash.com/photo-1485962398705-ef6a13c41e8f?auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="bento-card-content">
+                            <span class="bento-tag">🌮 Sazón Real</span>
+                            <h3>Con o Sin Picante</h3>
+                            <p>Gran opción de platos de la gastronomía mexicana con alternativa de ajustar el nivel de picante según tu preferencia. Sabores limpios, deliciosos y adaptados al paladar local.</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card card-medium">
+                        <div class="bento-card-bg" style="background-image: linear-gradient(to top, rgba(17,17,21,0.95), rgba(17,17,21,0.3)), url('https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="bento-card-content">
+                            <span class="bento-tag">🎁 Fiestas</span>
+                            <h3>Música en vivo & Cumpleaños</h3>
+                            <p>¡Celebra tu cumpleaños o momentos especiales acompañado de margaritas de primer nivel, excelente atención y la mejor vibra grupal de la zona sur.</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card card-wide">
+                        <div class="bento-card-content-inline">
+                            <div class="bento-icon-box">💰</div>
+                            <div>
+                                <h3>Precios Accesibles y Económicos</h3>
+                                <p>Deléitate con platos contundentes de primer nivel sin remordimientos en el bolsillo. Precios reales en un rango de $20.000 a $30.000 por persona para parchar con un cobro justo.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Nuestra Carta</h2>
+                    <div class="title-line"></div>
+                    <p>Selecciona una categoría y descubre los platos favoritos de Los Chavos MS</p>
+                </div>
+
+                <div class="menu-tabs">
+                    <button class="tab-btn active" onclick="filtrarMenu('todos')">✨ Todo el Menú</button>
+                    <button class="tab-btn" onclick="filtrarMenu('fuertes')">🥩 Platos Fuertes</button>
+                    <button class="tab-btn" onclick="filtrarMenu('antojos')">🌮 Antojos & Tacos</button>
+                </div>
+
+                <div class="menu-grid-premium">
+                    
+                    <div class="menu-card-premium" data-categoria="fuertes">
+                        <div class="menu-card-img-box">
+                            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80" alt="Sombrero Bruja del 71">
+                            <span class="card-badge popular">🔥 El Más Vendido</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Sombrero Bruja del 71</h3>
+                                <span class="price">$28.000</span>
+                            </div>
+                            <p class="menu-card-text">Nuestra especialidad insignia de la casa. Base crujiente colmada de carne de primera sazonada, queso fundido, frijol refrito y pico de gallo.</p>
+                            <a href="https://wa.me/573124229573?text=Hola%20Los%20Chavos%20MS!%20%F0%9F%8C%AE%20Me%20gustar%C3%ADa%20ordenar%20el%20platillo%20estrella%3A%20*Sombrero%20Bruja%20del%2071*" target="_blank" class="btn-card-order">
+                                🛒 Ordenar plato
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="menu-card-premium" data-categoria="antojos">
+                        <div class="menu-card-img-box">
+                            <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=600&q=80" alt="Carnitas Taco">
+                            <span class="card-badge chef">⭐ Auténtico</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Carnitas Taco (3 Uds)</h3>
+                                <span class="price">$22.000</span>
+                            </div>
+                            <p class="menu-card-text">Cerdo seleccionado y confitado a fuego lento hasta lograr una jugosidad óptima. Servidos sobre tortillas de maíz, cilantro y cebolla.</p>
+                            <a href="https://wa.me/573124229573?text=%C2%A1Hola!%20%F0%9F%87%B2%F0%9F%87%BD%20Se%20me%20antojaron%20unos%20*Tacos%20de%20Carnitas*.%20%C2%BFMe%20toman%20el%20pedido%3F" target="_blank" class="btn-card-order">
+                                🛒 Ordenar plato
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="menu-card-premium" data-categoria="fuertes">
+                        <div class="menu-card-img-box">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Costillitas de Cerdo">
+                            <span class="card-badge popular">💎 Imperdible</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Costillitas de Cerdo</h3>
+                                <span class="price">$29.000</span>
+                            </div>
+                            <p class="menu-card-text">Jugosas costillas de cerdo tiernas cocidas en su salsa, que se deshacen en la boca. Acompañadas de crocantes papas o patacón.</p>
+                            <a href="https://wa.me/573124229573?text=Buenas!%20%F0%9F%A4%A4%20Me%20recomendaron%20mucho%20las%20*Costillitas%20de%20Cerdo*%20%C2%BFMe%20ayudan%20con%20el%20env%C3%ADo%3F" target="_blank" class="btn-card-order">
+                                🛒 Ordenar plato
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="menu-card-premium" data-categoria="fuertes">
+                        <div class="menu-card-img-box">
+                            <img src="https://storage.googleapis.com/avena-recipes/2019/10/1571780042328.jpeg" alt="Burro Mexicano">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Burro Mexicano</h3>
+                                <span class="price">$26.000</span>
+                            </div>
+                            <p class="menu-card-text">Mega tortilla de trigo a la plancha armada con harto guacamole artesanal, arroz mexicano, mix de jugosas carnes y queso fundido.</p>
+                            <a href="https://wa.me/573124229573?text=Hola%20Los%20Chavos%20MS.%20Quiero%20ordenar%20el%20*Burro%20Mexicano*%20para%20calmar%20el%20antojo." target="_blank" class="btn-card-order">
+                                🛒 Ordenar plato
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="menu-card-premium" data-categoria="fuertes">
+                        <div class="menu-card-img-box">
+                            <img src="https://storage.googleapis.com/avena-recipes/2019/10/1571780554125.jpeg" alt="Picada Mexicana">
+                            <span class="card-badge promo">👥 Para Compartir</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Picada Mexicana</h3>
+                                <span class="price">$30.000</span>
+                            </div>
+                            <p class="menu-card-text">Combinación masiva para disfrutar en grupo: minitacos, quesadillas, totopos crujientes, harto pico de gallo y sour cream.</p>
+                            <a href="https://wa.me/573124229573?text=Hola%20%F0%9F%91%A5%20Quiero%20pedir%20la%20*Picada%20Mexicana*%20para%20compartir%20hoy." target="_blank" class="btn-card-order">
+                                🛒 Ordenar plato
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="menu-card-premium" data-categoria="antojos">
+                        <div class="menu-card-img-box">
+                            <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=600&q=80" alt="Patacones Con Pico de Gallo">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Patacones con Pico de Gallo</h3>
+                                <span class="price">$20.000</span>
+                            </div>
+                            <p class="menu-card-text">Fusión perfecta. Patacones crujientes dorados al punto ideal, acompañados de un colorido y fresco pico de gallo cítrico casero.</p>
+                            <a href="https://wa.me/573124229573?text=Hola!%20Me%20gustar%C3%ADa%20añadir%20unos%20*Patacones%20con%20Pico%20de%20Gallo*%20a%20mi%20pedido." target="_blank" class="btn-card-order">
+                                🛒 Ordenar plato
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="opiniones" class="reviews-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Lo que dicen nuestros clientes</h2>
+                    <div class="title-line"></div>
+                    <p>Calificación de ⭐ 4.7 / 5 en Google Maps basada en 117 opiniones reales</p>
+                </div>
+
+                <div class="carousel-wrapper-infinite">
+                    <div class="carousel-track">
+                        
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <span class="google-badge">Google</span>
+                            </div>
+                            <p class="review-text">"Muy buen lugar temático de la vecindad, la comida es exquisita y a un muy buen precio. En cuanto a la atención e instalaciones, es excelente."</p>
+                            <div class="review-scores"><span>🌮 Sabor: 5</span><span>🙋‍♂️ Servicio: 5</span><span>🎵 Ambiente: 5</span></div>
+                            <h4 class="review-author">Alejandro Guzmán</h4>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <span class="google-badge">Google</span>
+                            </div>
+                            <p class="review-text">"Excelente lugar para deleitar tu paladar con la gastronomía mexicana en un ambiente totalmente hermoso e inigualable donde podrás experimentar agradables momentos."</p>
+                            <div class="review-scores"><span>🌮 Sabor: 5</span><span>🙋‍♂️ Servicio: 5</span><span>🎵 Ambiente: 5</span></div>
+                            <h4 class="review-author">Johnatan Rodríguez</h4>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <span class="google-badge">Google</span>
+                            </div>
+                            <p class="review-text">"Gran opción de comida mexicana con la opción de sin o con picante. El servicio es fabuloso y los tacos de carnitas me encantan."</p>
+                            <div class="review-scores"><span>🌮 Sabor: 5</span><span>🙋‍♂️ Servicio: 4</span><span>🎵 Ambiente: 5</span></div>
+                            <h4 class="review-author">Leydy Rodríguez</h4>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <span class="google-badge">Google</span>
+                            </div>
+                            <p class="review-text">"Muy rica la comida, excelentes precios accesibles, buenas margaritas y la decoración de la vecindad es espectacular."</p>
+                            <div class="review-scores"><span>🌮 Sabor: 5</span><span>🙋‍♂️ Servicio: 5</span><span>🎵 Ambiente: 5</span></div>
+                            <h4 class="review-author">Johanna Durán</h4>
+                        </div>
+
+                        <div class="review-card" aria-hidden="true">
+                            <div class="review-header">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <span class="google-badge">Google</span>
+                            </div>
+                            <p class="review-text">"Muy buen lugar temático de la vecindad, la comida es exquisita y a un muy buen precio. En cuanto a la atención e instalaciones, es excelente."</p>
+                            <div class="review-scores"><span>🌮 Sabor: 5</span><span>🙋‍♂️ Servicio: 5</span><span>🎵 Ambiente: 5</span></div>
+                            <h4 class="review-author">Alejandro Guzmán</h4>
+                        </div>
+
+                        <div class="review-card" aria-hidden="true">
+                            <div class="review-header">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <span class="google-badge">Google</span>
+                            </div>
+                            <p class="review-text">"Excelente lugar para deleitar tu paladar con la gastronomía mexicana en un ambiente totalmente hermoso e inigualable donde podrás experimentar agradables momentos."</p>
+                            <div class="review-scores"><span>🌮 Sabor: 5</span><span>🙋‍♂️ Servicio: 5</span><span>🎵 Ambiente: 5</span></div>
+                            <h4 class="review-author">Johnatan Rodríguez</h4>
+                        </div>
+
+                        <div class="review-card" aria-hidden="true">
+                            <div class="review-header">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <span class="google-badge">Google</span>
+                            </div>
+                            <p class="review-text">"Gran opción de comida mexicana con la opción de sin o con picante. El servicio es fabuloso y los tacos de carnitas me encantan."</p>
+                            <div class="review-scores"><span>🌮 Sabor: 5</span><span>🙋‍♂️ Servicio: 4</span><span>🎵 Ambiente: 5</span></div>
+                            <h4 class="review-author">Leydy Rodríguez</h4>
+                        </div>
+
+                        <div class="review-card" aria-hidden="true">
+                            <div class="review-header">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <span class="google-badge">Google</span>
+                            </div>
+                            <p class="review-text">"Muy rica la comida, excelentes precios accesibles, buenas margaritas y la decoración de la vecindad es espectacular."</p>
+                            <div class="review-scores"><span>🌮 Sabor: 5</span><span>🙋‍♂️ Servicio: 5</span><span>🎵 Ambiente: 5</span></div>
+                            <h4 class="review-author">Johanna Durán</h4>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <div class="container grid-2">
+                <div class="contact-details">
+                    <h2>¡Pide tu orden o visítanos en la vecindad!</h2>
+                    <p class="contact-intro">Estamos listos para darte la bienvenida en nuestro salón temático o llevar lo mejor de nuestra parrilla mexicana a tu domicilio.</p>
+                    
+                    <div class="contact-info-list">
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>Cra 4 Este #42a O4 Sur, Bogotá, Colombia</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📞</span>
+                            <div>
+                                <strong>Teléfono Celular</strong>
+                                <p>+57 312 4229573</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">🕒</span>
+                            <div>
+                                <strong>Servicios & Horarios</strong>
+                                <p>Cierra a las 9:00 PM • Consumo en el lugar • Para llevar • Domicilios</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/573124229573?text=Hola%20Los%20Chavos%20MS!%20%F0%9F%8C%AE%20Vi%20su%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20hacer%20un%20pedido%20a%20domicilio." target="_blank" class="btn btn-whatsapp">
+                        <svg class="whatsapp-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="display:inline-block; vertical-align:middle; margin-right:8px;"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397 0 12.008 0c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 12.004-11.953 12.004-1.997-.001-3.961-.5-5.716-1.453L0 24zm6.59-4.846c1.6.95 3.488 1.449 5.412 1.451 5.428 0 9.85-4.417 9.853-9.852.001-2.633-1.025-5.105-2.89-6.973C17.157 1.862 14.69 .836 12.008.835 6.579.835 2.157 5.253 2.154 10.688c-.001 1.932.504 3.823 1.464 5.432l-.999 3.648 3.73-.978zm13.48-10.233c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                        Pedir a domicilio por WhatsApp
+                    </a>
+                </div>
+                
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-74.0900%2C4.5600%2C-74.0700%2C4.5800&layer=mapnik" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                    <a href="https://www.google.com/maps/place/Los+Chavos+MS/@4.5523528,-74.1023465,16.08z/data=!4m15!1m8!3m7!1s0x8e3f99f3fd79fa97:0xcdb6dae2f7e86cb1!2sLos+Chavos+MS!8m2!3d4.5485059!4d-74.0925987!10e5!16s%2Fg%2F11h245w435!3m5!1s0x8e3f99f3fd79fa97:0xcdb6dae2f7e86cb1!8m2!3d4.5485059!4d-74.0925987!16s%2Fg%2F11h245w435?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-floating-btn">
+                        🗺️ Abrir en Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Los Chavos MS. Todos los derechos reservados.</p>
+        <p style="font-size: 0.8rem; opacity: 0.5; margin-top: 6px; font-weight: 300; letter-spacing: 0.5px;">Antojitos & Tradición Mexicana</p>
+    </footer>
+
+    <script>
+        function filtrarMenu(categoria) {
+            // 1. Manejar las clases activas en los botones de pestañas
+            const botones = document.querySelectorAll('.tab-btn');
+            botones.forEach(btn => btn.classList.remove('active'));
+            
+            // Usar event de manera segura para navegadores modernos
+            if(window.event && window.event.target) {
+                window.event.target.classList.add('active');
+            }
+
+            // 2. Filtrar las tarjetas del menú basadas en las nuevas categorías ('fuertes' y 'antojos')
+            const tarjetas = document.querySelectorAll('.menu-card-premium');
+            
+            tarjetas.forEach(tarjeta => {
+                const catTarjeta = tarjeta.getAttribute('data-categoria');
+                
+                if (categoria === 'todos' || catTarjeta === categoria) {
+                    tarjeta.classList.remove('hidden');
+                } else {
+                    tarjeta.classList.add('hidden');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
